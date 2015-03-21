@@ -1,6 +1,0 @@
-Welcome to the Runestone wiki!
-
-Development Proposals
-
-* RSE-0001
-
