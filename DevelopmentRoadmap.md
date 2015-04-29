@@ -45,7 +45,7 @@ Runestone has always had two main components, and from day one I have struggled 
 - [ ] create a high level script for initializing a new project and building the project using sphinx. This script would be installed by pip when you install the modules.
 - [ ] Implement [[ RSE-0001 | RSE-0001 ]]
 - [ ] Add drag and drop matching assessment 
-- [ ] Add clickable area assessment 
+- [ ] Add clickable area assessment #585
 - [ ] Add SQL as a supported activecode language
 
 * On the server side I see the following:
