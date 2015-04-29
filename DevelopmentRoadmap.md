@@ -27,6 +27,7 @@ Runestone has always had two main components, and from day one I have struggled 
 
 1.  Cleanly separate book production from book serving
 2.  Free the components from restructuredText so they can be used in other markup languages or even raw html.
+  * See [[ RS-0001 | RS-0001 ]] and https://github.com/bnmnetp/newactivecode
 3.  Morph the book serving web application into a solid service based server so that books can be cleanly served anywhere, but use all of the runestone features as a web service.
 4.  Create an infrastructure where books can make use of more advanced machine learning algorithms to personalize the learning experience for each reader.
 
