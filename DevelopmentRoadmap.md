@@ -28,3 +28,33 @@ Runestone has always had two main components, and from day one I have struggled 
 1.  Cleanly separate book production from book serving
 2.  Free the components from restructuredText so they can be used in other markup languages or even raw html.
 3.  Morph the book serving web application into a solid service based server so that books can be cleanly served anywhere, but use all of the runestone features as a web service.
+4.  Create an infrastructure where books can make use of more advanced machine learning algorithms to personalize the learning experience for each reader.
+
+
+### Iterative Improvements
+
+* On the writing side I see the following happening:
+
+- [X] Create a separate repository that contains:  *thinkcspy*, *pythonds*, ``common``, and ``modules`` folders.
+- [ ] Move all the css and js from common into the appropriate module
+- [ ] remove the common folder
+- [ ] Make the modules folder available on pypi
+- [ ] move modules into its own repository
+- [ ] move *thinkcspy* and *pythonds* into its own repository
+- [ ] create a high level script for initializing a new project and building the project using sphinx. This script would be installed by pip when you install the modules.
+- [ ] Implement [[ RS-0001 | RS-0001 ]]
+
+* On the server side I see the following:
+
+- [ ] Make the move to flask -- in progress on the flask-migrate branch of https://github.com/bnmnetp/runestone
+- [ ] Implement the architecture shown in this diagram
+- [ ] restructure assignments and grading according to the following goals:
+  
+  - Make it easy for an instructor to add a custom assignment to their course
+  - When assessments (multiple choice, parsons, etc.) are part of an assignment, they should be auto graded
+  - When a coding assignment can be autograded it should be
+
+- [ ] Continue to support progress tracking, but add to it so that an instructor can get an overview
+- [ ] Continue to support highlighting, but allow a reader to see all of their highlights
+- [ ] Continue to support cohorts ?
+
