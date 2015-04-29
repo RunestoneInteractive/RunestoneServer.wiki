@@ -43,18 +43,24 @@ Runestone has always had two main components, and from day one I have struggled 
 - [ ] move *thinkcspy* and *pythonds* into its own repository
 - [ ] create a high level script for initializing a new project and building the project using sphinx. This script would be installed by pip when you install the modules.
 - [ ] Implement [[ RS-0001 | RS-0001 ]]
+- [ ] Add matching assessment
+- [ ] Add image map assessment
+- [ ] Add SQL as a supported activecode language
 
 * On the server side I see the following:
 
 - [ ] Make the move to flask -- in progress on the flask-migrate branch of https://github.com/bnmnetp/runestone
 - [ ] Implement the architecture shown in this diagram
-- [ ] restructure assignments and grading according to the following goals:
+
+<img src="https://www.dropbox.com/s/f126ozmciqou99o/Architecture2015.png?raw=1">
+
+- [ ] Restructure assignments and grading according to the following goals:
   
   - Make it easy for an instructor to add a custom assignment to their course
   - When assessments (multiple choice, parsons, etc.) are part of an assignment, they should be auto graded
   - When a coding assignment can be autograded it should be
 
-- [ ] Continue to support progress tracking, but add to it so that an instructor can get an overview
+- [ ] Continue to support chapter/subchapter progress tracking, but add to it so that an instructor can get an overview
 - [ ] Continue to support highlighting, but allow a reader to see all of their highlights
-- [ ] Continue to support cohorts ?
-
+- [ ] Continue to support reading groups
+ 
