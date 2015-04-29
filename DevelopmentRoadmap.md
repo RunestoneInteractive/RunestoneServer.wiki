@@ -64,4 +64,14 @@ Runestone has always had two main components, and from day one I have struggled 
 - [ ] Continue to support chapter/subchapter progress tracking, but add to it so that an instructor can get an overview
 - [ ] Continue to support highlighting, but allow a reader to see all of their highlights
 - [ ] Continue to support reading groups
+
+* Writing Projects
+
+- [ ] Clean up and make public the webfundamentals book
+- [ ] Add the advanced topics chapter to pythonds
+- [ ] Incorporate new assessments into thinkcspy
+- [ ] Write introductory chapters using blockly.  The idea is to start with a blocks language so that students can develop a better mental model before moving on to Python
+- [ ] Write the data modeling and querying book for CS-140
+
+
  
