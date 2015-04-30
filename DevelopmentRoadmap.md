@@ -34,7 +34,7 @@ Runestone has always had two main components, and from day one I have struggled 
 
 ### Iterative Improvements
 
-* On the writing side I see the following happening:
+#### On the writing side I see the following happening:
 
 - [X] Create a separate repository that contains:  *thinkcspy*, *pythonds*, ``common``, and ``modules`` folders.
 - [ ] Move all the css and js from common into the appropriate module
@@ -48,7 +48,7 @@ Runestone has always had two main components, and from day one I have struggled 
 - [ ] Add clickable area assessment [#585](../issues/585)
 - [ ] Add SQL as a supported activecode language
 
-* On the server side I see the following:
+#### On the server side I see the following:
 
 - [ ] Make the move to flask -- in progress on the flask-migrate branch of https://github.com/bnmnetp/runestone
 - [ ] Implement the architecture shown in this diagram
@@ -71,7 +71,7 @@ Runestone has always had two main components, and from day one I have struggled 
 
 - [ ] For people **not** using a book in a classroom setting, is there a way to harness social media to make the learning experience more communal?  Can we harness the fact that at any one time there are 50 or more people on the site?
 
-* Writing Projects
+#### Writing Projects
 
 - [ ] Clean up and make public the webfundamentals book
 - [ ] Add the advanced topics chapter to pythonds
