@@ -63,7 +63,13 @@ Runestone has always had two main components, and from day one I have struggled 
 
 - [ ] Continue to support chapter/subchapter progress tracking, but add to it so that an instructor can get an overview
 - [ ] Continue to support highlighting, but allow a reader to see all of their highlights
-- [ ] Continue to support reading groups
+- [ ] Continue to support reading groups / Cohorts
+
+  - This is an underused feature to date.  Only 80 cohorts have been created with about 120 total participants.
+  - Why is the feature underused?
+  - What can be done to make it easier, more natural to use?
+
+- [ ] For people **not** using a book in a classroom setting, is there a way to harness social media to make the learning experience more communal?  Can we harness the fact that at any one time there are 50 or more people on the site?
 
 * Writing Projects
 
