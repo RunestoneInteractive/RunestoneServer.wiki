@@ -69,6 +69,7 @@ Runestone has always had two main components, and from day one I have struggled 
   - Why is the feature underused?
   - What can be done to make it easier, more natural to use?
 
+- [ ] For instructors that want to customize thier course, allow them to build and upload a course to be served by the our serving infrastructure.
 - [ ] For people **not** using a book in a classroom setting, is there a way to harness social media to make the learning experience more communal?  Can we harness the fact that at any one time there are 50 or more people on the site?
 
 #### Writing Projects
