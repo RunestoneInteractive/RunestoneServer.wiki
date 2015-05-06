@@ -37,12 +37,14 @@ Runestone has always had two main components, and from day one I have struggled 
 #### On the writing side I see the following happening:
 
 - [X] Create a separate repository that contains:  *thinkcspy*, *pythonds*, ``common``, and ``modules`` folders.
-- [ ] Move all the css and js from common into the appropriate module
-- [ ] remove the common folder
-- [ ] Make the modules folder available on pypi
-- [ ] move modules into its own repository
-- [ ] move *thinkcspy* and *pythonds* into its own repository
-- [ ] create a high level script for initializing a new project and building the project using sphinx. This script would be installed by pip when you install the modules.
+- [X] Move all the css and js from common into the appropriate module
+- [X] remove the common folder
+- [X] Make the modules folder available on pypi
+- [X] Move modules into the RunestoneTools repository
+- [ ] Move *thinkcspy* and *pythonds* into their own repositories under the RunestoneInteractive organization
+- [X] create a high level script for initializing a new project and building the project using sphinx. This script would be installed by pip when you install the modules.
+- [ ] Upate existing modules to be Python3 compatible
+- [ ] Add the journal and other extensions from VT to the new Repo
 - [ ] Implement [[ RSE-0001 | RSE-0001 ]]  -- Make sure the sphinx extensions work with Python3 
 - [ ] Add drag and drop matching assessment 
 - [ ] Add clickable area assessment [#585](../issues/585)
