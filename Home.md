@@ -2,7 +2,8 @@ Welcome to the Runestone wiki!
 
 # Development Proposals
 
-* [[RSE-0001|RSE-0001]]
+* [[RSE-0001|RSE-0001]]  Web Components Proposal and Spec
+* [[RSE-0002|RSE-0002]]  Common API Spec
 * [[DevelopmentRoadmap | DevelopmentRoadmap ]]
 
 # Instructor Documentation
