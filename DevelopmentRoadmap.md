@@ -43,7 +43,7 @@ Runestone has always had two main components, and from day one I have struggled 
 - [X] Move modules into the RunestoneTools repository
 - [X] Move *thinkcspy* and *pythonds* into their own repositories under the RunestoneInteractive organization
 - [X] create a high level script for initializing a new project and building the project using sphinx. This script would be installed by pip when you install the modules.
-- [ ] Upate existing modules to be Python3 compatible
+- [X] Update existing modules to be Python3 compatible
 - [ ] Add the journal and other extensions from VT to the new Repo
 - [ ] Implement [[ RSE-0001 | RSE-0001 ]]  -- Make sure the sphinx extensions work with Python3 
 - [ ] Add drag and drop matching assessment 
