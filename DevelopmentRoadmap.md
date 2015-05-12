@@ -55,6 +55,25 @@ Runestone has always had two main components, and from day one I have struggled 
 
 - [ ] Make the move to flask -- in progress on the flask-migrate branch of https://github.com/bnmnetp/runestone
 - [ ] Implement the architecture shown in this diagram
+- [ ] Formally design and document an API to the ajax and login services
+  - Login must support cross domain CORS authentication so resources can be hosted anywhere
+  - Page login handling needs to be redesigned and made less brittle
+  - Unit / Regression tests of the API must be developed to automate testing
+  - Design a database schema that supports better retrieval for assessments than the current logs
+  - Develop a Javascript Library to encapsulate the AJAX API
+    - Logging an event
+    - Saving/retrieving code
+    - Saving/retrieving an answer to a multiple choice question
+    - Saving/retrieving an answer to fill in the blank
+    - Saving/retrieving an answer to codelens questions
+    - Saving/retrieving answers to parsons problems
+    - Saving/retrieving answers to short answer questions
+    - Saving/retrieving answers to new image map questions
+    - Saving/retrieving answers to drag and drop questions
+    - Retrieving CodeCoach Hints
+        
+
+
 
 <img src="https://www.dropbox.com/s/f126ozmciqou99o/Architecture2015.png?raw=1">
 
