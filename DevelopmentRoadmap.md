@@ -50,11 +50,16 @@ Runestone has always had two main components, and from day one I have struggled 
 - [ ] Add clickable area assessment [#585](../issues/585)
 - [ ] Add SQL as a supported activecode language
 - [ ] Refactor bookfuncs.js and user-highlights.js to support the components and provide a better API [[ RSE-0002 ]]
+- [ ] Add directives to support a syllabus style page with a course schedule and links to assignments sections to read
 
 #### On the server side I see the following:
 
 - [ ] Make the move to flask -- in progress on the flask-migrate branch of https://github.com/bnmnetp/runestone
 - [ ] Implement the architecture shown in this diagram
+
+
+<img src="https://www.dropbox.com/s/f126ozmciqou99o/Architecture2015.png?raw=1">
+
 - [ ] Formally design and document an API to the ajax and login services
   - Login must support cross domain CORS authentication so resources can be hosted anywhere
   - Page login handling needs to be redesigned and made less brittle
@@ -71,11 +76,6 @@ Runestone has always had two main components, and from day one I have struggled 
     - Saving/retrieving answers to new image map questions
     - Saving/retrieving answers to drag and drop questions
     - Retrieving CodeCoach Hints
-        
-
-
-
-<img src="https://www.dropbox.com/s/f126ozmciqou99o/Architecture2015.png?raw=1">
 
 - [ ] Restructure assignments and grading according to the following goals:
   
@@ -83,15 +83,31 @@ Runestone has always had two main components, and from day one I have struggled 
   - When assessments (multiple choice, parsons, etc.) are part of an assignment, they should be auto graded
   - When a coding assignment can be autograded it should be
 
-- [ ] Continue to support chapter/subchapter progress tracking, but add to it so that an instructor can get an overview
+- [ ] Continue to support chapter/subchapter progress tracking
+  
+  - Add to it so that an instructor can get an overview report for their course
+  - Make the tracking Javascript/API driven.  Having to run a script to parse all of the chapter files and titles is 
+  brittle and breaks the separation of book content from server.  Progress tracking could/should be driven from
+  the metadata directive, or we could develop a new directive for the progress button.
+  
 - [ ] Continue to support highlighting, but allow a reader to see all of their highlights
+
+  - user-highlights.js needs serious refactoring.
+  - Add a summary page for each user to see their highlights and go to the page with a particular highlight
+  
 - [ ] Continue to support reading groups / Cohorts
 
   - This is an underused feature to date.  Only 80 cohorts have been created with about 120 total participants.
   - Why is the feature underused?
   - What can be done to make it easier, more natural to use?
 
-- [ ] For instructors that want to customize thier course, allow them to build and upload a course to be served by the our serving infrastructure.
+- [ ] For instructors that want to customize their course, allow them to build and upload a course to be served by the our serving infrastructure.
+  
+  - I propose that for the new architecture instructors can simply provide a github URL for a totally customized book
+  - For "normal" custom courses we make a local branch for each course when building/rebuilding the course we
+  checkout that branch rather than copying the source.  Changes to the assignments page and the new syllabus page
+  can be tracked on the branch using git.
+
 - [ ] For people **not** using a book in a classroom setting, is there a way to harness social media to make the learning experience more communal?  Can we harness the fact that at any one time there are 50 or more people on the site?
 
 #### Writing Projects
