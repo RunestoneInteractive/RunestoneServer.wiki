@@ -51,7 +51,7 @@ Runestone has always had two main components, and from day one I have struggled 
 - [ ] Add SQL as a supported activecode language
 - [ ] Refactor bookfuncs.js and user-highlights.js to support the components and provide a better API [[ RSE-0002 ]]
 - [ ] Add directives to support a syllabus style page with a course schedule and links to assignments sections to read
-
+- [ ] Add additional metadata components to support the completion and progress tracking
 
 #### On the server side I see the following:
 
