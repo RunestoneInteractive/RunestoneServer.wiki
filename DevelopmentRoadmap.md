@@ -84,8 +84,9 @@ Runestone has always had two main components, and from day one I have struggled 
   - When assessments (multiple choice, parsons, etc.) are part of an assignment, they should be auto graded
   - When a coding assignment can be autograded it should be
 
-- [ ] Continue to support chapter/subchapter progress tracking
+- [ ] Continue to support chapter/subchapter progress tracking  See [[RSE0004|RSE0004]] for details
   
+  - This should be driven by Metadata tags on each subchapter, and Javascript code.
   - Add to it so that an instructor can get an overview report for their course
   - Make the tracking Javascript/API driven.  Having to run a script to parse all of the chapter files and titles is 
   brittle and breaks the separation of book content from server.  Progress tracking could/should be driven from
