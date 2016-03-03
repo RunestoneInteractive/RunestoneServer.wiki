@@ -44,12 +44,12 @@ Runestone has always had two main components, and from day one I have struggled 
 - [X] Move *thinkcspy* and *pythonds* into their own repositories under the RunestoneInteractive organization
 - [X] create a high level script for initializing a new project and building the project using sphinx. This script would be installed by pip when you install the modules.
 - [X] Update existing modules to be Python3 compatible
-- [ ] Add the journal and other extensions from VT to the new Repo
+- [X] Add the journal and other extensions from VT to the new Repo
 - [ ] Implement [[ RSE-0001 | RSE-0001 ]]  -- Make sure the sphinx extensions work with Python3 
-- [ ] Add drag and drop matching assessment 
-- [ ] Add clickable area assessment [#585](../issues/585)
+- [X] Add drag and drop matching assessment 
+- [X] Add clickable area assessment [#585](../issues/585)
 - [ ] Add SQL as a supported activecode language
-- [ ] Refactor bookfuncs.js and user-highlights.js to support the components and provide a better API [[ RSE-0002 ]]
+- [X] Refactor bookfuncs.js and user-highlights.js to support the components and provide a better API [[ RSE-0002 ]]
 - [ ] Add directives to support a syllabus style page with a course schedule and links to assignments sections to read
 - [ ] Add additional metadata components to support the completion and progress tracking
 
