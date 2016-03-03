@@ -45,13 +45,16 @@ Runestone has always had two main components, and from day one I have struggled 
 - [X] create a high level script for initializing a new project and building the project using sphinx. This script would be installed by pip when you install the modules.
 - [X] Update existing modules to be Python3 compatible
 - [X] Add the journal and other extensions from VT to the new Repo
-- [ ] Implement [[ RSE-0001 | RSE-0001 ]]  -- Make sure the sphinx extensions work with Python3 
+- [X] Implement [[ RSE-0001 | RSE-0001 ]]  -- Make sure the sphinx extensions work with Python3 
 - [X] Add drag and drop matching assessment 
 - [X] Add clickable area assessment [#585](../issues/585)
-- [ ] Add SQL as a supported activecode language
 - [X] Refactor bookfuncs.js and user-highlights.js to support the components and provide a better API [[ RSE-0002 ]]
 - [ ] Add directives to support a syllabus style page with a course schedule and links to assignments sections to read
 - [ ] Add additional metadata components to support the completion and progress tracking
+
+#### Stuff that is not as important right now
+
+- [ ] Add SQL as a supported activecode language
 
 #### On the server side I see the following:
 
@@ -94,8 +97,8 @@ Runestone has always had two main components, and from day one I have struggled 
   
 - [ ] Continue to support highlighting, but allow a reader to see all of their highlights
 
-  - user-highlights.js needs serious refactoring.
-  - Add a summary page for each user to see their highlights and go to the page with a particular highlight
+  - [X] user-highlights.js needs serious refactoring.
+  - [ ] Add a summary page for each user to see their highlights and go to the page with a particular highlight
   
 - [ ] Continue to support reading groups / Cohorts
 
