@@ -56,6 +56,20 @@ Runestone has always had two main components, and from day one I have struggled 
 
 - [ ] Add SQL as a supported activecode language
 
+
+#### Editing and Adding Problem Sets
+
+You want to think about this section in terms of an RST code generator.  The result of pressing the submit button will be an RST file that will need to be generated.
+
+- [ ] Create an interface that would allow instructors to select from existing problems and add their own.
+- [ ] Make a preview
+- [ ] Add an admin page whereby instructors can add and reorder multiple new pages
+- [ ] Add a dropdown to get to the instructor authored problem sets
+- [ ] Need to add an exercise directive the exercise directive takes the contents and store them in the DB
+- [ ] Want an import/export button to get the rst or submit the rst.
+
+
+
 #### On the server side I see the following:
 
 - [ ] Make the move to flask -- in progress on the flask-migrate branch of https://github.com/bnmnetp/runestone
