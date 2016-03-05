@@ -18,65 +18,56 @@
         + run *runestone serve* to access the book via http://localhost from a browser
         + edit the files inside the /_sources folder to change the contents of the book
 
-    * To contribute a book they have authored back to the public Runestone library, authors need to communicate directly with Brad Miller, and have him make a fork of their book from the Runestone github account and make it available on the public server that he runs (interactivepython.org).
-
     * To make the book available through a server that the author runs, the author needs to:
         + configure a webserver and SQL DB
         + install RunestoneServer, via git clone of a github fork of the RunestoneServer repo
         + git clone their book inside the books/ directory of the RunestoneServer installation
 
-    * In spring/summer 2016, we are not planning to make major changes to suppor textbook authors. The system seems to be working pretty well.        
+    * To contribute a book they have authored back to the public Runestone library, authors need to communicate directly with Brad Miller, and have him make a fork of their book from the Runestone github account and make it available on the public server that he runs (interactivepython.org).
 
+    * The system seems to be working pretty well already. In spring/summer 2016, we are planning just one improvement: 
+        + To aid authors in making their textbooks available via interactivepython.org, we will develop capabilities for automatic deployment via an automation server that monitors github repositories for those textbooks.       
 
 2. For teachers: Runestone should provide a library of free online interactive textbooks and services that make it easy to offer a course built around one of those textbooks.
 
+    * The site interactivepython.org provides a free hosted service, where teachers can instantiate a new "course", and then have their students sign up to be part of the course. The site is very successful.
+        + This part has succeeded beyond my wildest dreams. 
+        + Hundreds of high schools
+        + Hundreds of colleges and universtities
+        + Thousands of individual learners
+        + Unique daily visitors has grown to nearly ten thousand
+        + However, the infrastructure is definitely showing its age, and needs an update.
 
-3. For students:
+    * In spring/summer 2016, we would like to do a number of things to improve the experience for teachers
+        + Improve the splash page and documentation so that teachers know what they can do and how to do it
+        + Improve the authoring tools for teachers to create daily/weekly activities for their students to do
+        + Make more activity types gradable
+        + Improve integration with LMS like Sakai, Moodle, and Canvas
+        + Enhance the community of practice that is growing around the email list runestone_instructors@googlegroups.com 
 
-4. For Runestone developers: 
+3. For students: Runestone should provide online books with interactive features that enhance learning.
 
-  
-2.  To provide a freely available online library of interactive textbooks that . -- (interactivepython.org is the first incarnation of this goal)
+    * Many features are working very well, including:
+        + ActiveCode windows
+        + Multiple choice questions with feedback
+        + Parsons problems
+        + Automated feedback via Unit Tests
+        + Time quizzes
+        + And several others
 
-  * This part has succeeded beyond my wildest dreams. 
-  * Hundreds of high schools
-  * Hundreds of colleges and universtities
-  * Thousands of individual learners
-  * Unique daily visitors has grown to nearly ten thousand
-  * However, the infrastructure is definitely showing its age, and needs an update.
+    * In spring/summer 2016, we would like to:
+        + Add additional features to Parsons problems (Georgia Tech)
+        + Make UX improvements in a few areas where there are frictions currently
 
-3.  To allow someone to easily get started writing their own interactive resource (book, lab, quiz, lecture notes, etc.). I typically use *book* to mean all of the above, and will continue to do so throughout this document. I think this has largely not been achieved.  Too much git, too much pip, too much command line for many people.
+4. For Runestone developers: Runestone should be an easy community join.
+
+    * Currently, there are a handful of developers who are making contributions to RunestoneComponents and/or RunestoneServer. They do this by forking repos on github, editing and testing on their own machines, and then making Pull Requests on github back to the original repositories.
+    * Runestone incorporates terrific tools from other open source projects, including Sphinx and skulpt. Some Runestone developers have also participated in those projects.
+    * In spring/summer 2016, we would like to:
+        + Improve the documentation for how to get started as a Runestone developer.
+
 
 ## A Way Forward
-
-### Goals
-
-1.  Cleanly separate book production from book serving
-2.  Free the components from restructuredText so they can be used in other markup languages or even raw html.
-  * See [[ RSE-0001 | RSE-0001 ]] and https://github.com/bnmnetp/newactivecode
-3.  Morph the book serving web application into a solid service based server so that books can be cleanly served anywhere, but use all of the runestone features as a web service.
-4.  Create an infrastructure where books can make use of more advanced machine learning algorithms to personalize the learning experience for each reader.
-
-
-### Iterative Improvements
-
-#### On the writing side I see the following happening:
-
-- [X] Create a separate repository that contains:  *thinkcspy*, *pythonds*, ``common``, and ``modules`` folders.
-- [X] Move all the css and js from common into the appropriate module
-- [X] remove the common folder
-- [X] Make the modules folder available on pypi
-- [X] Move modules into the RunestoneTools repository
-- [X] Move *thinkcspy* and *pythonds* into their own repositories under the RunestoneInteractive organization
-- [X] create a high level script for initializing a new project and building the project using sphinx. This script would be installed by pip when you install the modules.
-- [X] Update existing modules to be Python3 compatible
-- [X] Add the journal and other extensions from VT to the new Repo
-- [X] Implement [[ RSE-0001 | RSE-0001 ]]  -- Make sure the sphinx extensions work with Python3 
-- [X] Add drag and drop matching assessment 
-- [X] Add clickable area assessment [#585](../issues/585)
-- [X] Refactor bookfuncs.js and user-highlights.js to support the components and provide a better API [[ RSE-0002 ]]
-- [ ] Add directives to support a syllabus style page with a course schedule and links to assignments sections to read
-- [ ] Add additional metadata components to support the completion and progress tracking
 
 #### Stuff that is not as important right now
 
@@ -119,7 +110,7 @@ At this time we will not add a feature to upload a file of users to register for
 
 - [ ] Enhance the LTI integration to support login on other systems besides Canvas
 - [ ] Allow grades to be pushed to the LMS from Runestone and vice versa
-- [ ] Allow Assignments create in Runestone to be pushed to the LMS
+- [ ] Allow Assignments created in Runestone to be pushed to the LMS
 - [ ] Configure the integration when the course is created
 
 ## Support for Authors
@@ -135,6 +126,41 @@ At this time we will not add a feature to upload a file of users to register for
 - [ ] Continue to support highlighting, but allow a reader to see all of their highlights
 - [ ] Add a summary page for each user to see their highlights and go to the page with a particular highlight
 - [ ] Consider removing the user cohort code until it can be redesigned / reimplemented
+
+
+
+#### 2015 Accomplishments (and a few unfinished wishes)
+
+In 2015, Brad Miller architected a major refactoring. Below is some history from the RoadMap for that.
+ 
+### Goals
+
+1.  Cleanly separate book production from book serving
+2.  Free the components from restructuredText so they can be used in other markup languages or even raw html.
+  * See [[ RSE-0001 | RSE-0001 ]] and https://github.com/bnmnetp/newactivecode
+3.  Morph the book serving web application into a solid service based server so that books can be cleanly served anywhere, but use all of the runestone features as a web service.
+4.  Create an infrastructure where books can make use of more advanced machine learning algorithms to personalize the learning experience for each reader.
+
+
+### Iterative Improvements
+
+#### On the writing side I see the following happening:
+
+- [X] Create a separate repository that contains:  *thinkcspy*, *pythonds*, ``common``, and ``modules`` folders.
+- [X] Move all the css and js from common into the appropriate module
+- [X] remove the common folder
+- [X] Make the modules folder available on pypi
+- [X] Move modules into the RunestoneTools repository
+- [X] Move *thinkcspy* and *pythonds* into their own repositories under the RunestoneInteractive organization
+- [X] create a high level script for initializing a new project and building the project using sphinx. This script would be installed by pip when you install the modules.
+- [X] Update existing modules to be Python3 compatible
+- [X] Add the journal and other extensions from VT to the new Repo
+- [X] Implement [[ RSE-0001 | RSE-0001 ]]  -- Make sure the sphinx extensions work with Python3 
+- [X] Add drag and drop matching assessment 
+- [X] Add clickable area assessment [#585](../issues/585)
+- [X] Refactor bookfuncs.js and user-highlights.js to support the components and provide a better API [[ RSE-0002 ]]
+- [ ] Add directives to support a syllabus style page with a course schedule and links to assignments sections to read
+- [ ] Add additional metadata components to support the completion and progress tracking
 
 
 
@@ -187,6 +213,3 @@ At this time we will not add a feature to upload a file of users to register for
 - [ ] Incorporate new assessments into thinkcspy
 - [ ] Write introductory chapters using blockly.  The idea is to start with a blocks language so that students can develop a better mental model before moving on to Python
 - [ ] Write the data modeling and querying book for CS-140
-
-
- 
