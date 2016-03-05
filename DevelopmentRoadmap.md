@@ -128,6 +128,7 @@ At this time we will not add a feature to upload a file of users to register for
 - [ ] Continue to support highlighting, but allow a reader to see all of their highlights
 - [ ] Add a summary page for each user to see their highlights and go to the page with a particular highlight
 - [ ] Consider removing the user cohort code until it can be redesigned / reimplemented
+- [ ] Make code coach work
 
 
 
