@@ -1,16 +1,42 @@
-## Preamble
 
-Runestone has always had two main components, and from day one I have struggled with keeping these two things independent, and easy to use.  Much of this is my own fault through ignorance, laziness, lack of time, premature optimization, the usual crowd.   But I've been giving this a lot of thought and I think I may have arrived a much better place.
+## High Level Goals and Current State (March 2016)
 
-## High Level Goals and Current State
+1. For book authors: Runestone should become the LaTeX for writing *interactive* books.
 
-1.  The loftiest of goals for Runestone has always been to become the LaTeX for writing interactive books.  That remains as a lofty and as yet unattained goal. We have a great collection of components, but:
+    * A small number of authors have created books using RuneStone, either from scratch or by forking and editing existing books. The following authors have created books that they have made publicly availalble:
+        + Brad Miller
+        + David Ranum
+        + Mark Guzdial
+        + Barb Ericson
+        + Paul Resnick
+        + ...perhaps others that we don't know about! Please tell us.
 
-  * They are largely trapped inside of restructuredText
-  * Although we have a handful of authors, we don't have a vast number of authors
-  * Using the writing tools requires you to clone a repository that contains a vast amount of web application stuff that is unrelated to writing.
+    * Currently, authors do the following to get started
+        + install RunestoneComponents, by executing *pip install runestone*
+        + run *runestone init* (or git clone a github fork of one of the existing books in order to edit it)
+        + run *runestone build*
+        + run *runestone serve* to access the book via http://localhost from a browser
+        + edit the files inside the /_sources folder to change the contents of the book
 
-2.  To provide a freely available online library of interactive textbooks. -- (interactivepython.org is the first incarnation of this goal)
+    * To contribute a book they have authored back to the public Runestone library, authors need to communicate directly with Brad Miller, and have him make a fork of their book from the Runestone github account and make it available on the public server that he runs (interactivepython.org).
+
+    * To make the book available through a server that the author runs, the author needs to:
+        + configure a webserver and SQL DB
+        + install RunestoneServer, via git clone of a github fork of the RunestoneServer repo
+        + git clone their book inside the books/ directory of the RunestoneServer installation
+
+    * In spring/summer 2016, we are not planning to make major changes to suppor textbook authors. The system seems to be working pretty well.        
+
+
+2. For teachers: Runestone should provide a library of free online interactive textbooks and services that make it easy to offer a course built around one of those textbooks.
+
+
+3. For students:
+
+4. For Runestone developers: 
+
+  
+2.  To provide a freely available online library of interactive textbooks that . -- (interactivepython.org is the first incarnation of this goal)
 
   * This part has succeeded beyond my wildest dreams. 
   * Hundreds of high schools
