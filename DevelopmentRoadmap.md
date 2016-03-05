@@ -68,6 +68,14 @@ You want to think about this section in terms of an RST code generator.  The res
 - [ ] Need to add an exercise directive the exercise directive takes the contents and store them in the DB
 - [ ] Want an import/export button to get the rst or submit the rst.
 
+#### Login management
+
+- [ ] generalize course_instructor table to course_user table
+- [ ] add a field to course_user to say whether they what level of privilege they have (student or instructor)
+- [ ] use the user_state table to direct a user to the last course they were logged in
+- [ ] Add a menu item for instructors and students to switch to any course they are registered for
+- [ ] Add an interface to allow an instructor to add TA's
+- [ ] change the profile form to allow the user to register for an additional course
 
 
 #### On the server side I see the following:
