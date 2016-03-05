@@ -67,6 +67,7 @@ You want to think about this section in terms of an RST code generator.  The res
 - [ ] Add a dropdown to get to the instructor authored problem sets
 - [ ] Need to add an exercise directive the exercise directive takes the contents and store them in the DB
 - [ ] Want an import/export button to get the rst or submit the rst.
+- [ ] tighten up login checking to make sure you are only allow on the courses you are registered for.
 
 #### Login management
 
