@@ -56,6 +56,7 @@ Runestone has always had two main components, and from day one I have struggled 
 
 - [ ] Add SQL as a supported activecode language
 
+## Support for Teachers
 
 #### Editing and Adding Problem Sets
 
@@ -82,6 +83,12 @@ You want to think about this section in terms of an RST code generator.  The res
 - [ ] Add a field to the course to allow/disallow registration for a course
 
 At this time we will not add a feature to upload a file of users to register for a course as that leads to lots of weird cases down the road with students registering late dropping etc.
+
+## Support for Authors
+
+#### github integration
+
+- [ ] Set up a CI service of some kind on interactivepython.org so that authors we trust can push changes to a fork of one of our books, or a book of their very own, and the book will automatically build and deploy.
 
 
 #### On the server side I see the following:
