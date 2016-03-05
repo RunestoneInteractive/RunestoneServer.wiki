@@ -130,6 +130,9 @@ At this time we will not add a feature to upload a file of users to register for
 - [ ] Consider removing the user cohort code until it can be redesigned / reimplemented
 - [ ] Make code coach work
 
+#### Wishlist
+
+- [ ] Add a feature like Xcode playgrounds to the activecode editor
 
 
 #### 2015 Accomplishments (and a few unfinished wishes)
@@ -221,3 +224,5 @@ In 2015, Brad Miller architected a major refactoring. Below is some history from
 #### Stuff that is not as important right now
 
 - [ ] Add SQL as a supported activecode language
+
+
