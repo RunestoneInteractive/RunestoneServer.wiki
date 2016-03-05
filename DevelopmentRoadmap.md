@@ -100,8 +100,8 @@ You want to think about this section in terms of an RST code generator.  The res
 - [ ] Add a tabular admin interface to allow an instructor to edit two fields associated with each of the people registered for their course:
   - [ ] student vs. instructor privilege level
   - [ ] The external identifier field
-- [ ] change the profile form to allow the user to register for an additional course
-- [ ] for all reports include first, last, and email address to identify the student
+- [ ] Change the profile form to allow the user to register for an additional course
+- [ ] For all reports include first, last, email address, and extenrnal id (if set) to identify the student. 
 - [ ] Add a field to the course to allow/disallow registration for a course. Make this field be settable on the form for creating/editing courses.
 
 At this time we will not add a feature to upload a file of users to register for a course as that leads to lots of weird cases down the road with students registering late dropping etc.
