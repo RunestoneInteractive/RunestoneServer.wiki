@@ -69,6 +69,9 @@ You want to think about this section in terms of an RST code generator.  The res
 - [ ] Need to add an exercise directive the exercise directive takes the contents and store them in the DB
 - [ ] Want an import/export button to get the rst or submit the rst.
 - [ ] tighten up login checking to make sure you are only allow on the courses you are registered for.
+- [ ] Assignment types need to be configurable for the course rather than for the entire site
+- [ ] Assessments (multiple choice, parsons, etc.) should be autograded when they are part of an assignment
+- [ ] Allow for additional assessment of programming problems using regex matching against the source
 
 #### Login management
 
@@ -84,6 +87,15 @@ You want to think about this section in terms of an RST code generator.  The res
 
 At this time we will not add a feature to upload a file of users to register for a course as that leads to lots of weird cases down the road with students registering late dropping etc.
 
+- [ ] Add a mechanism for allowing teachers to copy their assignments from a previous course
+
+#### Integration with other LMS systems
+
+- [ ] Enhance the LTI integration to support login on other systems besides Canvas
+- [ ] Allow grades to be pushed to the LMS from Runestone and vice versa
+- [ ] Allow Assignments create in Runestone to be pushed to the LMS
+- [ ] Configure the integration when the course is created
+
 ## Support for Authors
 
 #### github integration
@@ -91,11 +103,19 @@ At this time we will not add a feature to upload a file of users to register for
 - [ ] Set up a CI service of some kind on interactivepython.org so that authors we trust can push changes to a fork of one of our books, or a book of their very own, and the book will automatically build and deploy.
 
 
-#### On the server side I see the following:
+## Reader Facing Improvements
+
+- [ ] Remove Load and Save buttons and have code auto saved/loaded  -- possibly allow VCR controls for looking at previous versions of code
+- [ ] Continue to support highlighting, but allow a reader to see all of their highlights
+- [ ] Add a summary page for each user to see their highlights and go to the page with a particular highlight
+- [ ] Consider removing the user cohort code until it can be redesigned / reimplemented
+
+
+
+## Server
 
 - [ ] Make the move to flask -- in progress on the flask-migrate branch of https://github.com/bnmnetp/runestone
 - [ ] Implement the architecture shown in this diagram
-
 
 <img src="https://www.dropbox.com/s/f126ozmciqou99o/Architecture2015.png?raw=1">
 
@@ -116,12 +136,6 @@ At this time we will not add a feature to upload a file of users to register for
     - Saving/retrieving answers to drag and drop questions
     - Retrieving CodeCoach Hints
 
-- [ ] Restructure assignments and grading according to the following goals:
-  
-  - Make it easy for an instructor to add a custom assignment to their course
-  - When assessments (multiple choice, parsons, etc.) are part of an assignment, they should be auto graded
-  - When a coding assignment can be autograded it should be
-
 - [ ] Continue to support chapter/subchapter progress tracking  See [[RSE0004|RSE0004]] for details
   
   - This should be driven by Metadata tags on each subchapter, and Javascript code.
@@ -129,17 +143,7 @@ At this time we will not add a feature to upload a file of users to register for
   - Make the tracking Javascript/API driven.  Having to run a script to parse all of the chapter files and titles is 
   brittle and breaks the separation of book content from server.  Progress tracking could/should be driven from
   the metadata directive, or we could develop a new directive for the progress button.
-  
-- [ ] Continue to support highlighting, but allow a reader to see all of their highlights
 
-  - [X] user-highlights.js needs serious refactoring.
-  - [ ] Add a summary page for each user to see their highlights and go to the page with a particular highlight
-  
-- [ ] Continue to support reading groups / Cohorts
-
-  - This is an underused feature to date.  Only 80 cohorts have been created with about 120 total participants.
-  - Why is the feature underused?
-  - What can be done to make it easier, more natural to use?
 
 - [ ] For instructors that want to customize their course, allow them to build and upload a course to be served by the our serving infrastructure.
   
