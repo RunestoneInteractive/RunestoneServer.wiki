@@ -77,6 +77,11 @@ You want to think about this section in terms of an RST code generator.  The res
 - [ ] Add an interface to allow an instructor to add TA's
 - [ ] change the profile form to allow the user to register for an additional course
 
+- [ ] for all reports include first, last, and email address to identify the student
+- [ ] Add a field to the course to allow/disallow registration for a course
+
+At this time we will not add a feature to upload a file of users to register for a course as that leads to lots of weird cases down the road with students registering late dropping etc.
+
 
 #### On the server side I see the following:
 
