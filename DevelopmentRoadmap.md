@@ -103,6 +103,7 @@ You want to think about this section in terms of an RST code generator.  The res
 - [ ] Change the profile form to allow the user to register for an additional course
 - [ ] For all reports include first, last, email address, and extenrnal id (if set) to identify the student. 
 - [ ] Add a field to the course to allow/disallow registration for a course. Make this field be settable on the form for creating/editing courses.
+- [ ] Create and enforce a policy and enrolling/un-enrolling students.  Currently the system is designed with the idea that you create a new course each time you teach it.  Some instructors have resisted this idea, and this has led to requests to allow them to delete students.  This isn't fair to the students who should be allowed to access their work.  But it does create additional work for instructors who want to re-use assignments.  Perhaps a system where an instructor could transfer assignments from one course to another would suffice.
 
 At this time we will not add a feature to upload a file of users to register for a course as that leads to lots of weird cases down the road with students registering late dropping etc.
 
