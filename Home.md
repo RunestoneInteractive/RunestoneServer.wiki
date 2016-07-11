@@ -6,7 +6,7 @@ Welcome to the Runestone wiki!
 * [[RSE-0002|RSE-0002]]  Common API Spec
 * [[RSE-0003|RSE-0003]]  REST API Design Proposal
 * [[DevelopmentRoadmap | DevelopmentRoadmap ]]
-* [[RSE-0005|RSE-0005]]  New Design for Instructor Interface
+* [[RSE-0005|RSE-0005-Redesigned-Instructor-Interface]]  New Design for Instructor Interface
 
 # Instructor Documentation
 
