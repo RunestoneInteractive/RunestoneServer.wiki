@@ -38,6 +38,7 @@ Goal:   To be the LaTeX of interactive authoring environments
 * Update dragndrop to allow for multiple matches with same category
 
 ## Content
+Goal: Provide the best, most compelling content for introductory computer science and data science at all levels (middle school, high school, college, university)
 * Many more Exercises can/should be autograded
 * Revisions to FOPP based on this year's feeedback
 * Finish the web fundamentals textbook
