@@ -36,6 +36,7 @@ Goal:   To be the LaTeX of interactive authoring environments
 * Incorporate Brett Victor / Swift Playground ideas into activecode
 * create a sound module for sphinx to manipulate sound waves
 * Update dragndrop to allow for multiple matches with same category
+* Enhance the Altair module to allow for more complex/compound graphs
 
 ## Content
 Goal: Provide the best, most compelling content for introductory computer science and data science at all levels (middle school, high school, college, university)
