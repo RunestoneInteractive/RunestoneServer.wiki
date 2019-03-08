@@ -52,3 +52,9 @@ Goal: Provide the best, most compelling content for introductory computer scienc
 	* provide feedback on progress at the bottom of each page
         * make it more clear when a student is on a non-login page versus the correct page for their course
 
+## Skulpt
+
+* Move to Python3 grammar
+* Implement more Python3 features
+* Fix known problem in the image module with loading images from the assignment page
+
