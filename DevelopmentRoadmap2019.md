@@ -5,15 +5,15 @@ The ideas below need to have details and design added.  Some ideas have been on 
 ## Runestone Server
 Goal:  Serve 2 million students a day
 
-* Complete Python3 transition
-* Complete unittest coverage
+* Complete Python 3 transition. Status: [PR #1216](https://github.com/RunestoneInteractive/RunestoneServer/pull/1216) provides all known Python 3 syntax updates. However, the grading unit tests fail. Help is needed!
+* Complete unittest coverage.
 * Move to dynamic pages for all books rather than the (re)build system
 * Add Visualizations from the the AC dashboard to the instructors page
 * Progress page needs to be re-done to improve performance for large courses
 * Complete work on LTI integration with Canvas/Moodle and others with simple interface for teachers to set up
 * Run our own JOBE server for Java, et. al.
 * Dockerize
-* Mastery based learning environment -- cannot continue to next chapter until demonstrated mastery over current
+* Mastery-based learning environment -- cannot continue to next chapter until demonstrated mastery over current
 * Supporter badges
 * Copy assignments from course to course
 * template assignments for all courses based on FOPP?
@@ -23,7 +23,7 @@ Goal:  Serve 2 million students a day
 	* intelligent TIE integration
 
 ## RunestoneComponents
-Goal:   To be the LaTeX of interactive authoring environments
+Goal: To be the LaTeX of interactive authoring environments
 
 * Continue to build out pair programming features
 * Better Python3 support in Skulpt
