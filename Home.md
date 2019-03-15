@@ -8,6 +8,7 @@ Welcome to the Runestone wiki!
 * [[RSE-0003|RSE-0003]]  REST API Design Proposal
 * [[OldRoadmap2016|OldRoadmap2016]] Development Roadmap from 2016 
 * [[RSE-0005|RSE-0005-Redesigned-Instructor-Interface]]  New Design for Instructor Interface
+* [[RSE-0006|RSE-0006]] Dynamic book routing
 
 # Instructor Documentation
 
