@@ -7,7 +7,7 @@ Goal:  Serve 2 million students a day
 
 * Complete Python 3 transition. Status: [PR #1216](https://github.com/RunestoneInteractive/RunestoneServer/pull/1216) provides all known Python 3 syntax updates. However, the grading unit tests fail. Help is needed!
 * Complete unittest coverage.
-* Move to dynamic pages for all books rather than the (re)build system
+* Move to dynamic pages for all books rather than the (re)build system. See [[RSE-0006|RSE-0006]].
 * Add Visualizations from the the AC dashboard to the instructors page
 * Progress page needs to be re-done to improve performance for large courses
 * Complete work on LTI integration with Canvas/Moodle and others with simple interface for teachers to set up
