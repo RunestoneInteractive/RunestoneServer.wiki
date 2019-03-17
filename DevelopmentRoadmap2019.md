@@ -9,6 +9,7 @@ Goal:  Serve 2 million students a day
 * Complete unittest coverage.
 * Move to dynamic pages for all books rather than the (re)build system. See [[RSE-0006|RSE-0006]].
 * Add Visualizations from the the AC dashboard to the instructors page
+* Tree View for selecting exercises should have icons to indicate autogradeable and possibly question type and difficulty to make it easier for instructors to find appropriate questions
 * Progress page needs to be re-done to improve performance for large courses
 * Complete work on LTI integration with Canvas/Moodle and others with simple interface for teachers to set up
 * Run our own JOBE server for Java, et. al.
