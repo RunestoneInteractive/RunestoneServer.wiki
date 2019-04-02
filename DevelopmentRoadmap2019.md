@@ -20,6 +20,7 @@ Goal:  Serve 2 million students a day
 * Mastery-based learning environment -- cannot continue to next chapter until demonstrated mastery over current
 * Supporter badges
 * Copy assignments from course to course
+* Add a checkbox so that an assignment may actually be used as a timed quiz.  This would simply mean adding the wrapping a timed wrapper around all of the questions when the page is rendered.
 * template assignments for all courses based on FOPP?
 * Could we show page by page progress on every page of the book...
 * Revive code coach
