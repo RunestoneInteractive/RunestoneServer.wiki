@@ -34,6 +34,7 @@ Goal: To be the LaTeX of interactive authoring environments
 * Better Python3 support in Skulpt
 * Add blocks language support
 * Integration with Collab or Jupyterlab
+* Add spreadsheet directive [[RSE-0007|RSE-0007]]
 * Update CodeLens to support Java, C++, Javascript
 * debugger for activcode
 * Create a REPL directive to include REPL in text
