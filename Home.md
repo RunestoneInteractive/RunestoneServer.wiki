@@ -26,4 +26,4 @@ Welcome to the Runestone wiki!
 
 * Getting a server up and running
 * Contributing to Runestone
-* [[Writing Unit Tests]]
+* [[Writing Unit Tests with pytest for Runestone Server]]
