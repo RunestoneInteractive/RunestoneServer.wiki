@@ -10,7 +10,6 @@ Goal:  Serve 2 million students a day
   * Every endpoint should be thoroughly tested. A number of endpoints raise exceptions -- see [test-server.py FIXME comments](https://github.com/RunestoneInteractive/RunestoneServer/blob/master/tests/test_server.py#L535).
   * New tests that allow testing client-side JS interactions with the server need to be developed.
   * Old tests which rely on pre-populated data should be ported to the new test framework and use synthetic data. This includes all tests in `test_admin.py`, `test_assignments.py`, and `test-dashboard.py` along with some code in `test_ajax.py`.
-* Move to dynamic pages for all books rather than the (re)build system. See [[RSE-0006|RSE-0006]].
 * Add Visualizations from the the AC dashboard to the instructors page
 * Tree View for selecting exercises should have icons to indicate autogradeable and possibly question type and difficulty to make it easier for instructors to find appropriate questions
 * Progress page needs to be re-done to improve performance for large courses
