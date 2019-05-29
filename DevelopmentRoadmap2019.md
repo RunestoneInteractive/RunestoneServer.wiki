@@ -5,7 +5,6 @@ The ideas below need to have details and design added.  Some ideas have been on 
 ## Runestone Server
 Goal:  Serve 2 million students a day
 
-* Complete Python 3 transition. Status: [PR #1216](https://github.com/RunestoneInteractive/RunestoneServer/pull/1216) provides all known Python 3 syntax updates. However, the grading unit tests fail. Help is needed!
 * Complete unittest coverage.
   * Every endpoint should be thoroughly tested. A number of endpoints raise exceptions -- see [test-server.py FIXME comments](https://github.com/RunestoneInteractive/RunestoneServer/blob/master/tests/test_server.py#L535).
   * New tests that allow testing client-side JS interactions with the server need to be developed.
